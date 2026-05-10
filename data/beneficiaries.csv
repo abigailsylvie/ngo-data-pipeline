@@ -1,0 +1,101 @@
+name,age,sex,region,location,aid_type,quantity,date,vulnerability_level
+Sylvie Marchal,58,Female,Est,Maroua,School supplies,10,2025-09-11,Low
+Benoît Evrard,55,Male,Sud-Ouest,Maroua,School supplies,1,2026-03-10,Medium
+Catherine Poulain,43,Female,Nord-Ouest,Ngaoundéré,School supplies,7,2025-11-05,High
+Thomas de la Ferreira,64,Male,Nord,Garoua,Cash transfer,8,2025-09-10,Medium
+Aurélie Pierre,56,Female,Littoral,Kumba,Cash transfer,4,2025-05-15,High
+Célina Legros-Guillou,23,Female,Littoral,Maroua,School supplies,4,2025-11-05,Medium
+Étienne de la Klein,55,Male,Adamaoua,Douala,Food basket,2,2026-05-06,Medium
+Grégoire Renard,63,Male,Adamaoua,Douala,Cash transfer,4,2026-03-16,Low
+Timothée Dubois-Faivre,48,Male,Ouest,Garoua,Medical kit,5,2025-06-03,Low
+Antoine Neveu,18,Male,Est,Bamenda,Medical kit,3,2025-08-11,Medium
+Françoise de la Collin,62,Female,Est,Bafoussam,Food basket,2,2026-03-20,High
+Gilbert Étienne-Descamps,26,Male,Adamaoua,Ngaoundéré,Food basket,4,2025-12-11,High
+Capucine Joly,24,Female,Nord,Bertoua,Food basket,9,2026-01-08,Medium
+Claire Lenoir,39,Female,Nord-Ouest,Bertoua,Food basket,6,2025-11-29,Low
+Philippe De Oliveira,39,Male,Littoral,Bamenda,Medical kit,4,2025-10-05,Low
+Mathilde Rocher-Chevalier,32,Female,Nord-Ouest,Ebolowa,Medical kit,4,2025-11-02,High
+Christophe Guérin,54,Male,Sud,Ebolowa,Food basket,5,2025-11-13,Low
+François Loiseau,35,Male,Centre,Bertoua,Food basket,7,2026-01-01,Medium
+Stéphane Hernandez,48,Male,Est,Douala,School supplies,3,2025-11-07,Low
+Charlotte Joseph,29,Female,Extrême-Nord,Bamenda,School supplies,1,2025-09-26,High
+Augustin Mahe,23,Male,Nord,Bertoua,Medical kit,5,2025-07-11,Medium
+Christine Mahe,61,Female,Sud-Ouest,Ebolowa,Food basket,6,2025-06-04,Low
+Henri Gosselin,49,Male,Littoral,Ebolowa,Medical kit,1,2025-12-29,High
+Alfred Fournier,63,Male,Adamaoua,Ngaoundéré,Medical kit,10,2026-03-27,Low
+Louis Mahe,23,Male,Sud,Bertoua,Food basket,10,2025-05-18,Low
+Yves Renard,21,Male,Ouest,Ebolowa,School supplies,10,2025-11-02,Low
+Nath Robert,49,Female,Est,Ngaoundéré,Medical kit,1,2025-11-13,Medium
+Caroline-Michelle Brun,21,Female,Littoral,Bertoua,Cash transfer,6,2025-07-19,Medium
+Alexandre-Auguste Philippe,68,Male,Ouest,Bafoussam,Food basket,5,2025-05-14,High
+Aurore Cousin,36,Female,Est,Kumba,Food basket,5,2026-04-04,Low
+Franck Costa,49,Male,Extrême-Nord,Ngaoundéré,Medical kit,7,2026-02-16,High
+Diane Henry,40,Female,Ouest,Yaoundé,Cash transfer,7,2026-01-06,High
+Laure Roussel,30,Female,Sud-Ouest,Kumba,Cash transfer,3,2026-04-06,Low
+Martin Morvan,39,Male,Centre,Bafoussam,Food basket,1,2025-06-27,High
+Caroline Barbe,66,Female,Ouest,Douala,Food basket,10,2026-04-15,Low
+Jean-Henri Lefort,27,Male,Sud-Ouest,Kumba,Cash transfer,5,2025-07-06,Medium
+Aurore de la Grégoire,64,Female,Est,Douala,Medical kit,8,2025-07-28,Medium
+Alexandria Neveu,60,Female,Extrême-Nord,Bafoussam,School supplies,6,2026-04-30,Low
+François Mendès du Descamps,29,Male,Ouest,Bamenda,School supplies,6,2025-06-24,Medium
+Émile Blanchard,65,Male,Nord,Bafoussam,Cash transfer,7,2025-08-11,High
+Aurore-Lucie Gautier,68,Female,Nord-Ouest,Ngaoundéré,Food basket,10,2026-05-06,High
+Margaret Charles,28,Female,Nord,Ebolowa,Food basket,2,2025-07-10,Medium
+Raymond Moulin de la Brun,18,Male,Nord,Kumba,School supplies,8,2026-04-07,Low
+Hortense-Luce Leconte,23,Female,Extrême-Nord,Kumba,Medical kit,5,2025-11-28,High
+Victor Devaux,18,Male,Nord-Ouest,Bertoua,Cash transfer,9,2025-12-19,Medium
+Diane-Caroline Carlier,54,Female,Extrême-Nord,Bamenda,Food basket,4,2026-01-10,Low
+Alain Faivre,59,Male,Sud,Bafoussam,Medical kit,3,2025-05-09,Low
+Élise Le Lacroix,63,Female,Nord,Bertoua,School supplies,1,2025-12-13,Low
+Arnaude Guillon,45,Female,Adamaoua,Bamenda,School supplies,1,2025-10-23,Medium
+Raymond Hervé,57,Male,Extrême-Nord,Bafoussam,Medical kit,7,2026-04-12,High
+Augustin Gosselin,61,Male,Nord,Bafoussam,Food basket,9,2025-08-06,High
+René de la Carlier,23,Male,Nord-Ouest,Maroua,Medical kit,2,2025-10-16,High
+Aurore Laurent,23,Female,Sud-Ouest,Yaoundé,Cash transfer,2,2025-12-15,Medium
+Nicolas-Laurent Godard,22,Male,Adamaoua,Douala,Cash transfer,8,2025-10-10,Medium
+Mathilde-Valérie Briand,58,Female,Littoral,Yaoundé,Medical kit,9,2026-04-12,Medium
+Zacharie Bouvet-Barre,39,Male,Extrême-Nord,Yaoundé,Food basket,6,2025-10-15,Low
+Amélie Huet-Pinto,43,Female,Est,Garoua,Food basket,9,2025-12-11,Medium
+François Boutin,22,Male,Extrême-Nord,Douala,Food basket,6,2026-04-12,Medium
+Vincent Le Clément,34,Male,Extrême-Nord,Garoua,Food basket,10,2025-10-29,Low
+Brigitte Lesage du Ferrand,49,Female,Littoral,Ngaoundéré,Cash transfer,10,2025-05-26,Medium
+Christophe Gay,57,Male,Nord-Ouest,Bamenda,Food basket,7,2026-02-07,High
+Pauline Rousset-Guilbert,65,Female,Littoral,Ebolowa,Food basket,7,2025-11-07,High
+Léon Albert,31,Male,Sud,Maroua,Food basket,5,2025-08-26,High
+Théophile Baron de la Benoit,35,Male,Extrême-Nord,Douala,Medical kit,10,2026-04-29,Medium
+Pauline Fouquet,48,Female,Est,Douala,Medical kit,5,2026-04-15,Low
+Gabrielle Camus,65,Female,Centre,Ebolowa,Food basket,6,2025-06-19,Low
+Mathilde-Mathilde Michel,23,Female,Sud,Garoua,School supplies,8,2026-02-27,Medium
+Brigitte Bourdon de Maury,33,Female,Littoral,Maroua,School supplies,9,2025-07-10,Medium
+Lucie Diaz de la Michel,67,Female,Extrême-Nord,Ngaoundéré,Food basket,6,2025-06-10,Medium
+Gérard Faure,46,Male,Adamaoua,Bertoua,Cash transfer,4,2025-06-10,High
+Henri Blanchard,18,Male,Extrême-Nord,Kumba,Cash transfer,7,2026-04-15,Medium
+Anaïs Bouvet,54,Female,Nord,Garoua,School supplies,8,2026-04-29,High
+Xavier Da Silva,41,Male,Adamaoua,Bafoussam,Cash transfer,2,2025-11-05,Medium
+Thierry Fabre-Da Costa,44,Male,Nord-Ouest,Bafoussam,Cash transfer,7,2025-07-31,High
+Virginie Merle,28,Female,Sud,Bertoua,Cash transfer,4,2025-12-26,Medium
+Manon Gauthier,57,Female,Centre,Yaoundé,Food basket,1,2026-02-11,Medium
+Augustin de Petitjean,68,Male,Sud,Bamenda,Cash transfer,8,2025-07-27,High
+Émilie de Pascal,64,Female,Adamaoua,Ngaoundéré,Medical kit,7,2026-04-28,High
+Mathilde Perrot,31,Female,Nord-Ouest,Bamenda,School supplies,2,2026-03-26,High
+Alex Lopez,32,Female,Centre,Ngaoundéré,Cash transfer,6,2025-12-13,High
+Mathilde Vincent,50,Female,Sud-Ouest,Ebolowa,Cash transfer,4,2026-02-23,Medium
+Margot Robert,27,Female,Est,Garoua,Food basket,5,2026-03-15,Low
+Nath Traore-Robert,40,Female,Ouest,Bafoussam,Medical kit,1,2026-04-22,High
+Martin-Guillaume Lagarde,67,Male,Est,Ngaoundéré,Medical kit,8,2025-05-29,High
+Henri Guibert,29,Male,Centre,Kumba,Medical kit,3,2025-10-22,Medium
+Manon David,53,Female,Sud-Ouest,Garoua,Food basket,2,2025-06-29,High
+Laurence Tessier,24,Female,Adamaoua,Douala,Food basket,10,2026-03-22,Low
+Émile Lagarde-Lecomte,54,Male,Ouest,Ngaoundéré,Cash transfer,8,2025-11-08,High
+René Rolland,23,Male,Nord-Ouest,Bertoua,Medical kit,7,2025-12-01,Medium
+Hélène Boutin,43,Female,Ouest,Douala,School supplies,4,2026-03-09,Low
+Franck du Andre,42,Male,Adamaoua,Douala,School supplies,7,2025-12-21,Medium
+Stéphane Guilbert,51,Male,Littoral,Douala,Cash transfer,4,2025-07-22,Medium
+Simone Muller,48,Female,Nord,Bafoussam,Medical kit,9,2025-06-06,Medium
+Marthe Lamy,30,Female,Est,Bafoussam,School supplies,10,2025-10-18,Medium
+Françoise Collet,38,Female,Nord-Ouest,Yaoundé,Medical kit,8,2026-02-11,Medium
+Nath Cohen du Giraud,68,Female,Nord,Garoua,Medical kit,7,2026-04-15,Medium
+Vincent Moulin,35,Male,Sud-Ouest,Ebolowa,School supplies,10,2026-01-20,Low
+Louise-Pauline Hervé,66,Female,Sud,Kumba,Cash transfer,5,2026-03-19,High
+Mathilde-Geneviève Muller,39,Female,Nord,Maroua,Cash transfer,5,2026-02-12,Medium
+Martine Monnier,58,Female,Ouest,Yaoundé,Food basket,7,2025-08-27,Medium

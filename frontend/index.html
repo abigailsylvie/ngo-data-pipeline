@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGO Data Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #ffffff;
+      --bg-subtle: #f9f9f8;
+      --border: #e5e4e0;
+      --text-primary: #1a1a18;
+      --text-secondary: #6b6b66;
+      --text-muted: #9b9b96;
+      --accent: #1a5c3a;
+      --accent-light: #e8f5ee;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg-subtle);
+      color: var(--text-primary);
+      min-height: 100vh;
+    }
+
+    nav {
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      padding: 0 2.5rem;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .nav-tag {
+      font-size: 0.7rem;
+      font-weight: 500;
+      background: var(--accent-light);
+      color: var(--accent);
+      padding: 3px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .page {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 2.5rem 2rem;
+    }
+
+    .hero {
+      margin-bottom: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+
+    .hero p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      max-width: 560px;
+      line-height: 1.7;
+    }
+
+    /* ── Metrics ── */
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: var(--border);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      margin-bottom: 2rem;
+    }
+
+    .metric {
+      background: var(--bg);
+      padding: 1.25rem 1.5rem;
+    }
+
+    .metric-value {
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--accent);
+      letter-spacing: -0.03em;
+      line-height: 1;
+      margin-bottom: 0.35rem;
+    }
+
+    .metric-label {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* ── Cards ── */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .card-header {
+      padding: 1rem 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .card-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    .card-desc {
+      font-size: 0.775rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .card-body {
+      padding: 1.5rem;
+    }
+
+    /* ── Table ── */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.825rem;
+    }
+
+    th {
+      text-align: left;
+      font-size: 0.7rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      padding: 0.5rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    td {
+      padding: 0.6rem 0.75rem;
+      border-bottom: 1px solid var(--border);
+      color: var(--text-secondary);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    tr:hover td { background: var(--bg-subtle); }
+
+    /* ── Loading ── */
+    .loading {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem 2.5rem;
+      display: flex;
+      justify-content: space-between;
+      margin-top: 2rem;
+    }
+
+    footer p {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <span class="nav-brand">NGO Beneficiary Dashboard,  Cameroon</span>
+  <span class="nav-tag">Data Pipeline</span>
+</nav>
+
+<div class="page">
+
+  <div class="hero">
+    <h1>Aid Distribution Overview</h1>
+    <p>Real-time tracking of beneficiaries, regional coverage, and aid distribution across Cameroon. Updated automatically from field agent reports.</p>
+  </div>
+
+  <!-- Metrics -->
+  <div class="metrics">
+    <div class="metric">
+      <div class="metric-value" id="total-beneficiaries">—</div>
+      <div class="metric-label">Total beneficiaries</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value" id="total-regions">—</div>
+      <div class="metric-label">Regions covered</div>
+    </div>
+    <div class="metric">
+      <div class="metric-value" id="total-aid-types">—</div>
+      <div class="metric-label">Types of aid distributed</div>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="grid-2">
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Beneficiaries by Region</div>
+        <div class="card-desc">Distribution of aid across Cameroon regions</div>
+      </div>
+      <div class="card-body">
+        <canvas id="regions-chart"></canvas>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-header">
+        <div class="card-title">Aid Type Distribution</div>
+        <div class="card-desc">Breakdown of aid categories distributed</div>
+      </div>
+      <div class="card-body">
+        <canvas id="aid-chart"></canvas>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Beneficiaries Table -->
+  <div class="card">
+    <div class="card-header">
+      <div class="card-title">Beneficiary Records</div>
+      <div class="card-desc">Full list of registered beneficiaries</div>
+    </div>
+    <div class="card-body" style="padding: 0;">
+      <div id="table-loading" class="loading">Loading beneficiaries...</div>
+      <table id="beneficiaries-table" style="display:none;">
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Sex</th>
+            <th>Region</th>
+            <th>Location</th>
+            <th>Aid Type</th>
+            <th>Quantity</th>
+            <th>Date</th>
+            <th>Vulnerability</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>NGO Data Pipeline Cameroon Field Operations</p>
+  <p>Built with FastAPI · SQLite · Chart.js</p>
+</footer>
+
+<script>
+  const API = 'http://localhost:8000'
+
+  // ── Load metrics and charts ──────────────────────────────────
+
+  async function loadRegions() {
+    const res = await fetch(`${API}/regions`)
+    const data = await res.json()
+
+    // Update metric
+    document.getElementById('total-regions').textContent = data.regions.length
+
+    // Extract labels and values
+    const labels = data.regions.map(r => r.region)
+    const values = data.regions.map(r => r.count)
+
+    // Draw bar chart
+    new Chart(document.getElementById('regions-chart'), {
+      type: 'bar',
+      data: {
+        labels: labels,
+        datasets: [{
+          label: 'Beneficiaries',
+          data: values,
+          backgroundColor: '#1a5c3a',
+          borderRadius: 4,
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: { legend: { display: false } },
+        scales: {
+          y: { beginAtZero: true, ticks: { stepSize: 2 } }
+        }
+      }
+    })
+  }
+
+  async function loadAidTypes() {
+    const res = await fetch(`${API}/aid-types`)
+    const data = await res.json()
+
+    // Update metric
+    document.getElementById('total-aid-types').textContent = data.aid_types.length
+
+    // Extract labels and values
+    const labels = data.aid_types.map(r => r.type)
+    const values = data.aid_types.map(r => r.count)
+
+    // Draw pie chart
+    new Chart(document.getElementById('aid-chart'), {
+      type: 'doughnut',
+      data: {
+        labels: labels,
+        datasets: [{
+          data: values,
+          backgroundColor: ['#1a5c3a', '#2d8a5e', '#4db87e', '#80d4a8'],
+          borderWidth: 0,
+        }]
+      },
+      options: {
+        responsive: true,
+        plugins: {
+          legend: { position: 'bottom', labels: { font: { size: 11 } } }
+        }
+      }
+    })
+  }
+
+  async function loadBeneficiaries() {
+    const res = await fetch(`${API}/beneficiaries`)
+    const data = await res.json()
+
+    // Update metric
+    document.getElementById('total-beneficiaries').textContent = data.total
+
+    // Fill table
+    const tbody = document.getElementById('table-body')
+    data.beneficiaries.forEach(b => {
+      tbody.innerHTML += `
+        <tr>
+          <td>${b.name}</td>
+          <td>${b.age}</td>
+          <td>${b.sex}</td>
+          <td>${b.region}</td>
+          <td>${b.location}</td>
+          <td>${b.aid_type}</td>
+          <td>${b.quantity}</td>
+          <td>${b.date}</td>
+          <td>${b.vulnerability_level}</td>
+        </tr>
+      `
+    })
+
+    document.getElementById('table-loading').style.display = 'none'
+    document.getElementById('beneficiaries-table').style.display = 'table'
+  }
+
+  // ── Run everything ───────────────────────────────────────────
+  async function init() {
+    await Promise.all([
+      loadRegions(),
+      loadAidTypes(),
+      loadBeneficiaries(),
+    ])
+  }
+
+  init()
+</script>
+</body>
+</html>
